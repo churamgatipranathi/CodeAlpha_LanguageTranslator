@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Language Translation Tool</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Language Translation Tool</h1>
+
+    <form method="POST">
+
+        <label>Enter Text:</label><br>
+        <textarea name="text" rows="5" cols="40"></textarea><br><br>
+
+        <label>Translate From:</label><br>
+
+<select name="source">
+    <option value="en">English</option>
+    <option value="te">Telugu</option>
+    <option value="hi">Hindi</option>
+    <option value="ta">Tamil</option>
+    <option value="kn">Kannada</option>
+</select>
+
+<br><br>
+        <label>Translate To:</label><br>
+
+        <select name="target">
+            <option value="te">Telugu</option>
+            <option value="hi">Hindi</option>
+            <option value="ta">Tamil</option>
+            <option value="kn">Kannada</option>
+            <option value="fr">French</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Translate</button>
+
+    </form>
+
+    <h2>Translated Text:</h2>
+    <p>{{ translated_text }}</p>
+</div>
+<body>
+<div class="container">
